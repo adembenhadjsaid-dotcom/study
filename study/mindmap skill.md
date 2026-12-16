@@ -1,0 +1,50 @@
+---
+name: mindmap
+description: Use every time the learner asks for a mind map, carte mentale, carte heuristique, visual revision map, خريطة ذهنية or asks to turn a lesson, PDF or notes into a mind map in Study. Create illustrated, accurate, beautifully designed, print-ready maps; use as many pages as needed. Do not activate for ordinary explanations or exercise corrections.
+---
+
+# Mindmap skill — Study
+
+## 1. Resolve the assignment before designing
+
+Read local instructions, the relevant wiki and the exact Theme Design System when available. Open the original lesson PDF and inspect every relevant page, including annotations, visuals, legends and tables. If the user supplied a visual reference, look at the actual image, not just its caption. Record what it demonstrates (background, palette, illustration style, typography or layout) and what is explicitly locked. A portrait style reference does **not** change an approved landscape format. Do not borrow another Theme's visual identity.
+
+- **New map:** condense the course faithfully into a visual revision aid. Do not add unsupported facts or drop key definitions, examples, relationships or exam exceptions. Preserve specialist terms, values, units, mathematical signs and the source language. Do not launch a full cours, physique or Prof workflow just to make a map.
+- **Revision:** open the latest user-approved version. List exactly what is allowed to change: e.g. figure size/placement, palette, or background. Freeze everything else. For a visual-only revision, freeze all text and scientific labels, page order, diagrams that represent real evidence, and the approved font/format. Keep accents, formulas, numbers and punctuation; only wrapping and page geometry may change as required. Do not rewrite a sentence to make it fit.
+- If the target (maps vs. course, or which reference applies) is genuinely ambiguous, ask one focused question; do not silently modify both.
+
+## 2. Lock content, then plan the map
+
+Before generating images, prepare a simple page ledger: page title, central concept, exact French/Arabic/etc. strings for each branch, the connector meaning and direction, matched source figure and page, existing labels, and approximate print size. On a new map, lock wording after reviewing it against the source. On a revision save the prior text layer or a verified transcription as the baseline.
+
+Use one visual entry point and meaningful levels or sequences. Branch, compare, or show a process according to the content; do not force a fixed four-card template. Use arrows to show links, not decorations. Put each picture next to or just below **the specific idea it explains**; reserve space for pictures before composing the text. Size the useful part of a figure, not its white border. Avoid photos floating at page edges or sitting under an unrelated paragraph. Use an overview plus follow-up maps when the content needs them: do not reduce required type size or squeeze everything into one page.
+
+## 3. Produce visual layers in parallel
+
+1. **Create the style layer with the image model.** Give it the user's reference as an actual image when available, the Theme palette, page aspect ratio and explicit placement rules. Request a textless background or asset sheet: paper, watercolor decor, and science illustrations as separate components. A shared approved background may be reused for consistency, never a full flattened page as a substitute for distinct maps. Keep decor outside the reading area. Do not ask the model to render paragraphs, titles, equations, axes or scientific captions.
+2. **Prepare figure batches.** Extract exact source figures at native resolution or make a tight high-quality render/crop. In parallel, use the image model to refresh appropriate **unlabeled explanatory art** or generate missing schematic illustrations, with the original figure/style image as a reference. Separate each illustration into its own file. Keep an inventory of its source, its target branch and whether it is a source image or generated art. Where tools permit, run independent pages/asset groups concurrently and review each when ready. Do not spawn a custom rendering engine.
+3. **Keep evidence exact.** Preserve genuine microscopy, charts and their axes, measurements, chromosome banding, counted structures, and other diagnostic source imagery and labels. A model redraw is not scientific evidence. Recover the original or recrop it, and enlarge it physically in the layout. If refreshing the unlabelled part of a source is safe, composite the verified art separately and preserve the genuine labels exactly. Reject hallucinated text or misleading structures; keep the verified original instead. Do not claim that interpolating pixels recreates fine detail.
+4. **Compose with separate layers.** In a standard editor or PDF layout tool, place the generated background, clean figure assets and the approved exact text independently. Compose typography as real embedded vector text, with appropriate glyph coverage, math/RTL as needed, and opaque high-contrast ink. The layout tool may position sourced/generated art, apply the approved layout using simple shapes, connectors, and soft panel fills, and export the PDF. Use the image model for artistic backgrounds and new illustrations, never code to fabricate scientific evidence. Keep files and layers separate so further visual revisions do not regenerate text. If the image model is unavailable, report it instead of claiming work used it.
+
+## 4. Print and design defaults
+
+- Default **A4 landscape, 297 × 210 mm**; preserve an explicitly requested orientation. Use roughly 10–14 mm safe margins for content and fill the printable page. Edge decoration may run outward but must be expendable on a home printer.
+- Keep body text on SVT Thème 1 at **16 pt**, with room to read. For other Themes use the design system and the user's latest direction; prefer comparable readable size rather than small blocks of text. Match the approved font, not just approximate slant. Use larger titles and headers and only shrink nonessential source notes; never shrink the body to repair an overflow. Spill onto another page or reallocate space.
+- Avoid thin, pale, fuzzy or broken-looking lettering. Embed the fonts in the PDF; use opaque high-contrast text, a printing-friendly weight, and confirm at full print size. Use the actual italic typeface or a close calligraphic serif match if the original font is unavailable; do not use a generic slanted sans-serif as a replacement.
+- Apply the exact Theme palette and the current reference. For each figure decide explicitly between a large image beside text, directly below it, or a connected figure module. Do not leave a tiny centered thumbnail if the visual contains important details. Longer nodes can have more room than shorter ones. Controls for enlarging illustrations are reserved widths, tighter faithful crops and page breaks, not smaller type.
+
+### Approved example: Science / SVT Thème 1 only
+
+When no local example is available for biology, use the following reference. White or near-white open paper with a light sage wash and lush **watercolor leaves in the corners**, pastel mint structure with restrained pale teal/vanilla, forest-green headings, dark ink. Use a prominent rounded title band and a central topic with clear branching arrows. Biology visuals are colorful clean watercolor/ink on white, with room to read the diagrams. Prefer the approved italic serif **P052 Italic / Bold Italic** at 16 pt for body and stronger/larger headings. Keep text crisp when zoomed or printed. This is a visual reference, not a mandatory composition for all maps, and not a palette for other Themes.
+
+## 5. Verify before delivery
+
+- **Content:** visually compare each map with the source and checklist. In visual-only revisions compare the exported PDF text with the frozen baseline (allow wrapping/whitespace changes only when they have no semantic effect); separately inspect source-figure labels, formulas and numbers because raster labels do not appear in text extraction. Preserve reading/page order.
+- **Visual:** inspect every page at full size and in a thumbnail contact sheet, with a second check at normal print scale. Check title, font weight and size, contrast, margins, arrow direction, figure-caption association, crisp original captions, and that text, art and arrows never overlap. Compare before and after when changing figure size. If a figure is low-resolution, distinguish faithful preservation from generated art and come back to the best source instead of inventing detail.
+- **PDF:** reopen the PDF; verify A4 dimensions and orientation, ordered pages, working bookmarks if used, embedded fonts, and no clipped, substituted or garbled glyphs. If creating a combined copy, verify the maps changed as requested and the appended lesson pages render unchanged. Revise only the defective page or layer and rerender. Do not publish an unchecked draft.
+
+## 6. Save in Study and deliver
+
+Save the verified map PDF as a **derived resource**, separately from the source course, in the correct existing Study folder. Follow Study's version rule: preserve the previous approved PDF, make and verify a new version first, and obtain any required approval before replacing or deleting a prior PDF. If there are genuine corrections and the user asks for comparison, send before/after without changing their labels or order. Keep model working files, temporary crops and drafts outside persistent Study folders. Record the map, resource scope and source pages in the Theme wiki/index; record figure provenance and uncertainties without re-ingesting the full lesson. Do not replace the standalone course with a combined copy.
+
+Send the verified Drive PDF and a representative native/page-image preview when available. For a request for images only, export ordered individual high-resolution images (about 300 dpi where appropriate), rather than substituting the PDF. Speak Tunisian Arabic unless the user requests otherwise. Do not deliver only a plan or image prompt.
