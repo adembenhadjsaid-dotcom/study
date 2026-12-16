@@ -1,0 +1,5 @@
+BEGIN 1-2
+- Superposer ensuite par code le texte fidèle à la source dans les emplacements d’origine. Reproduire au plus près la famille et le poids de police, la taille, la couleur, l’interligne, l’alignement et la hiérarchie de la page défectueuse. Préserver les accents, indices, exposants et légendes ; ne pas sacrifier la lisibilité pour faire tenir le contenu.
+- Comparer la page corrigée avec la référence illustrée et avec la page source, vérifier les illustrations, les libellés et la lisibilité à l’échelle d’impression, puis remplacer uniquement cette page dans la nouvelle version. Cette règle ne permet pas de corriger silencieusement une erreur présente dans le support de cours original.
+
+END 1-2

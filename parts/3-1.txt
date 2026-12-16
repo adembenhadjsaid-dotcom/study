@@ -1,0 +1,26 @@
+BEGIN 3-1
+---
+name: mindmap
+description: Use every time the learner asks for a mind map, carte mentale, carte heuristique, visual revision map, خريطة ذهنية or asks to turn a lesson, PDF or notes into a mind map in Study. Create illustrated, accurate, beautifully designed, print-ready maps; use as many pages as needed. Do not activate for ordinary explanations or exercise corrections.
+---
+
+# Mindmap skill — Study
+
+## 1. Resolve the assignment before designing
+
+Read local instructions, the relevant wiki and the exact Theme Design System when available. Open the original lesson PDF and inspect every relevant page, including annotations, visuals, legends and tables. If the user supplied a visual reference, look at the actual image, not just its caption. Record what it demonstrates (background, palette, illustration style, typography or layout) and what is explicitly locked. A portrait style reference does **not** change an approved landscape format. Do not borrow another Theme's visual identity.
+
+- **New map:** condense the course faithfully into a visual revision aid. Do not add unsupported facts or drop key definitions, examples, relationships or exam exceptions. Preserve specialist terms, values, units, mathematical signs and the source language. Do not launch a full cours, physique or Prof workflow just to make a map.
+- **Revision:** open the latest user-approved version. List exactly what is allowed to change: e.g. figure size/placement, palette, or background. Freeze everything else. For a visual-only revision, freeze all text and scientific labels, page order, diagrams that represent real evidence, and the approved font/format. Keep accents, formulas, numbers and punctuation; only wrapping and page geometry may change as required. Do not rewrite a sentence to make it fit.
+- If the target (maps vs. course, or which reference applies) is genuinely ambiguous, ask one focused question; do not silently modify both.
+
+## 2. Lock content, then plan the map
+
+Before generating images, prepare a simple page ledger: page title, central concept, exact French/Arabic/etc. strings for each branch, the connector meaning and direction, matched source figure and page, existing labels, and approximate print size. On a new map, lock wording after reviewing it against the source. On a revision save the prior text layer or a verified transcription as the baseline.
+
+Use one visual entry point and meaningful levels or sequences. Branch, compare, or show a process according to the content; do not force a fixed four-card template. Use arrows to show links, not decorations. Put each picture next to or just below **the specific idea it explains**; reserve space for pictures before composing the text. Size the useful part of a figure, not its white border. Avoid photos floating at page edges or sitting under an unrelated paragraph. Use an overview plus follow-up maps when the content needs them: do not reduce required type size or squeeze everything into one page.
+
+## 3. Produce visual layers in parallel
+
+
+END 3-1

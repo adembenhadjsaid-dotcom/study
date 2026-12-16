@@ -1,0 +1,6 @@
+BEGIN 3-4
+Save the verified map PDF as a **derived resource**, separately from the source course, in the correct existing Study folder. Follow Study's version rule: preserve the previous approved PDF, make and verify a new version first, and obtain any required approval before replacing or deleting a prior PDF. If there are genuine corrections and the user asks for comparison, send before/after without changing their labels or order. Keep model working files, temporary crops and drafts outside persistent Study folders. Record the map, resource scope and source pages in the Theme wiki/index; record figure provenance and uncertainties without re-ingesting the full lesson. Do not replace the standalone course with a combined copy.
+
+Send the verified Drive PDF and a representative native/page-image preview when available. For a request for images only, export ordered individual high-resolution images (about 300 dpi where appropriate), rather than substituting the PDF. Speak Tunisian Arabic unless the user requests otherwise. Do not deliver only a plan or image prompt.
+
+END 3-4

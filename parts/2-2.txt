@@ -1,0 +1,4 @@
+BEGIN 2-2
+Rendre la page finale et contrôler visuellement le texte au format A4, les accents, le titre, le fond blanc, les marges, l’exactitude et la pertinence des illustrations. Pour une révision, comparer les pages de contenu avant/après et vérifier qu’elles sont inchangées si seule la couverture devait évoluer. Conserver les images de travail hors de Study/raw ; seul le PDF final et les ressources finales demandées y sont classés. Vérifier l’ordre, les signets et les liens Wiki après assemblage. Ne pas présenter une autre version comme référence active.
+
+END 2-2

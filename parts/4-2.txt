@@ -1,0 +1,17 @@
+BEGIN 4-2
+- **Reprendre l’organisation éditoriale, pas seulement le décor.** Titre principal navy serif qui se voit à l’échelle A4 ; sections hiérarchisées par des **encadrés numérotés**, bandeaux cyan/turquoise et repères ambre. Placer une expérience, ses chiffres et son schéma côte à côte quand utile. Une définition, un calcul et une remarque se repèrent d’un coup d’œil.
+- Fond papier blanc pour impression ; lavis uniquement dans les bandeaux/panneaux et les marges. Gros caractères nets, contrastés et non translucides. Pas de grosse image décorative derrière un texte, un tableau ou une mesure. Ajouter une page plutôt que rapetisser le texte.
+- Générer/éditer **chaque page**, couverture comprise, avec le modèle d’image ; lui donner contenu verrouillé et référence visuelle distincte. Le code ne dessine ni les pages, ni le décor, ni les figures scientifiques. Il est réservé à l’assemblage et à la validation, à la manipulation des fichiers et à la réparation texte ciblée permise par Cours skill.
+- Avant traitement d’une série, relire une page intérieure chargée et contrôler sa mise en page et son exactitude. Comparer page par page au contenu verrouillé. Si une page précise contient du texte faux ou illisible, demander au modèle d’effacer uniquement les lettres fautives en conservant art et mise en page ; reposer ensuite le texte exact dans ces zones, avec les mêmes taille, couleur et police. Ne pas généraliser à tout le document. Si un schéma est altéré, corriger au modèle ou réintégrer la figure source vérifiée comme figure, sans la redessiner en code.
+
+## 3. Composer le bon PDF
+
+- **Cours complet** : couverture A4 illustrée séparée avec le titre réel, matière et niveau confirmés ; puis le cours, puis « Formules : toute la leçon ». La dernière fiche reprend toutes les relations utiles vues, conditions, unités, conversions et sens des symboles, sans formules étrangères au chapitre. Si le chapitre n’a pas de relations algébriques, reprendre les règles et repères pertinents.
+- **Fiche de définitions seule** : titre, matière et chapitres organisés ; pas de feuille de formules imposée, ni de couverture additionnelle pour une petite fiche si elle ne sert pas le livrable. Respecter le nombre de pages et la portée si la personne les a fixés.
+- **Ensemble demandé** : les deux cahiers complets Physique/Chimie conservent l’ordre des leçons. Le PDF combiné de priorités est un troisième livrable, non un remplacement des cahiers complets. Les formules peuvent servir d’aides sous les définitions concernées, sans transformer la fiche en cours abrégé.
+
+## 4. Prioriser les définitions à partir des devoirs
+
+1. Lire le corpus pertinent du bon niveau et des leçons visées. Compter les **sujets distincts** ; un corrigé, une copie ou un extrait du même devoir ne compte pas une deuxième fois. Séparer sujets, séries de révision et exercices : les annexes aident à vérifier un contexte, mais ne gonflent pas les fréquences des sujets.
+
+END 4-2

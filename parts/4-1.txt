@@ -1,0 +1,30 @@
+BEGIN 4-1
+---
+name: physique-skill
+description: Utiliser quand la personne demande le workflow Physique skill de Study pour un cours, une fiche, des définitions ou une révision structurée de physique-chimie.
+---
+
+# Physique skill
+
+Lancer ce workflow quand la personne demande « physique skill », la même méthode pour une production Physique–Chimie dans Study, ou un livrable ciblé qui relève explicitement de cette méthode. Une photo seule, une explication, une correction d’exercice ou une question rapide ne déclenche pas une génération de PDF. Respecter le périmètre demandé : si seule une fiche doit changer, ne pas refaire les autres documents.
+
+## 0. Cours skill obligatoire, avant la production
+
+1. **Ouvrir et appliquer intégralement `cours skill.md`** à chaque production, même courte. Physique skill complète Cours skill, ne le remplace jamais. En cas de conflit de méthode, l’instruction actuelle de la personne et la règle de fidélité de Cours skill priment.
+2. Lire `couverture de cours skill.md` pour les couvertures, si disponibles, les consignes locales, l’index du thème et le système visuel réellement choisi.
+3. Confirmer niveau et matière. Retrouver le cours, les PDFs actuels et le bon dossier raw/wiki par leurs parents visibles. Vérifier les correspondances source → chapitre → page. Ne pas créer de doublon d’un dossier existant.
+
+## 1. Préparer un contenu verrouillé
+
+- Lire toutes les sources demandées ; vérifier l’ordre du cahier. Distinguer les vrais doublons, les cadrages du même support et les pages complémentaires.
+- **Pour une page de cours**, conserver mots, questions, réponses, légendes, calculs, valeurs, unités et ordre. Pour une refonte visuelle d’une fiche déjà vérifiée, verrouiller le texte et les figures de la fiche précédente. Ne jamais mélanger la matière du PDF de référence visuelle avec celle du cours à produire.
+- Toute addition pédagogique est dans un encadré « Précision » ou « Complément », distinct du texte original. Une erreur de la source reste identifiable ; expliciter le bon calcul à part. Marquer une lecture incertaine/illisible ; ne pas deviner.
+- **Pour une fiche de définitions demandée**, extraire les notions, rattacher chaque définition à la leçon d’origine, supprimer uniquement les doublons de sens et différencier définitions, règles, exemples et précisions. En refonte pure, préserver le nombre d’entrées et leur ordre. En édition priorisée explicitement demandée, conserver les entrées et appliquer l’ordre de §4.
+- Vérifier scientifiquement les signes, charges, seuils, conversions, symboles, données, sens des flèches, axes, branchements, doublets et indices/exposants. Distinguer résultat calculé et valeur mesurée. Une donnée de facture scolaire n’est pas un tarif actuel.
+
+## 2. Référence visuelle et mise en page
+
+Ouvrir la référence indiquée par la personne et regarder **une couverture, une page intérieure et le formulaire**. Si aucun modèle local n’existe, utiliser les règles ci-dessous. Un thème différent conserve son identité approuvée. Ne pas faire de refonte rétroactive sans demande.
+
+
+END 4-1

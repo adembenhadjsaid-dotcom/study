@@ -1,0 +1,18 @@
+BEGIN 3-3
+- Avoid thin, pale, fuzzy or broken-looking lettering. Embed the fonts in the PDF; use opaque high-contrast text, a printing-friendly weight, and confirm at full print size. Use the actual italic typeface or a close calligraphic serif match if the original font is unavailable; do not use a generic slanted sans-serif as a replacement.
+- Apply the exact Theme palette and the current reference. For each figure decide explicitly between a large image beside text, directly below it, or a connected figure module. Do not leave a tiny centered thumbnail if the visual contains important details. Longer nodes can have more room than shorter ones. Controls for enlarging illustrations are reserved widths, tighter faithful crops and page breaks, not smaller type.
+
+### Approved example: Science / SVT Thème 1 only
+
+When no local example is available for biology, use the following reference. White or near-white open paper with a light sage wash and lush **watercolor leaves in the corners**, pastel mint structure with restrained pale teal/vanilla, forest-green headings, dark ink. Use a prominent rounded title band and a central topic with clear branching arrows. Biology visuals are colorful clean watercolor/ink on white, with room to read the diagrams. Prefer the approved italic serif **P052 Italic / Bold Italic** at 16 pt for body and stronger/larger headings. Keep text crisp when zoomed or printed. This is a visual reference, not a mandatory composition for all maps, and not a palette for other Themes.
+
+## 5. Verify before delivery
+
+- **Content:** visually compare each map with the source and checklist. In visual-only revisions compare the exported PDF text with the frozen baseline (allow wrapping/whitespace changes only when they have no semantic effect); separately inspect source-figure labels, formulas and numbers because raster labels do not appear in text extraction. Preserve reading/page order.
+- **Visual:** inspect every page at full size and in a thumbnail contact sheet, with a second check at normal print scale. Check title, font weight and size, contrast, margins, arrow direction, figure-caption association, crisp original captions, and that text, art and arrows never overlap. Compare before and after when changing figure size. If a figure is low-resolution, distinguish faithful preservation from generated art and come back to the best source instead of inventing detail.
+- **PDF:** reopen the PDF; verify A4 dimensions and orientation, ordered pages, working bookmarks if used, embedded fonts, and no clipped, substituted or garbled glyphs. If creating a combined copy, verify the maps changed as requested and the appended lesson pages render unchanged. Revise only the defective page or layer and rerender. Do not publish an unchecked draft.
+
+## 6. Save in Study and deliver
+
+
+END 3-3

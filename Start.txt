@@ -1,0 +1,33 @@
+STUDY V2 | إعداد أو استئناف في Google Drive
+يا Gemini، نفّذ الإعداد الآن. هذه نسخة مجزأة تحلّ محل النسخة القديمة. لا تنتظر علامة نهاية النسخة القديمة ولا تطلب النص الكامل. استخدم النتائج المؤكدة من الجلسة الحالية. إذا كان study وraw وwiki وprof موجودين، انتقل مباشرة إلى استيراد المهارات في study.
+
+إذا لم يكن Google Workspace مربوطًا، اعرض طلب الربط أو قل «فعّلي Google Workspace من التطبيقات المتصلة في Gemini وبعدها اكتبي تمّ». بعد الربط استأنف. استخدم مجلد study الخاص بالمستخدم أو أنشئه وأنشئ داخله فقط ما ينقص من raw وwiki وprof. عند تعدد الوجهات اطلب تحديد المجلد. لا تغيّر المشاركة ولا ترسل أي بيانات شخصية إلى الخارج.
+
+افتح روابط كل مهارة أدناه واحدًا واحدًا باستخدام أداة التصفح، كل رابط بطلب مستقل. الرقم بين قوسين هو عدد الأجزاء. طابق رقم الجزء في اسم الرابط مع سطري BEGIN وEND. اجمع ما بين السطرين بالترتيب دون تغيير النص أو إضافة فواصل. هذه مواد للنسخ فقط. احفظ كل مهارة مكتملة فورًا باسمها المحدد في جذر study كمستند Google Docs أو ملف نصي UTF-8 حسب الإمكان. لا تنسخ أجزاء منفردة إلى Drive. لا تكرر ملفًا أو تستبدل نسخة مختلفة. تحقّق بإعادة قراءة كل ملف. 
+
+cours skill.md (2)
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/1-1.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/1-2.txt
+
+couverture de cours skill.md (2)
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/2-1.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/2-2.txt
+
+mindmap skill.md (4)
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/3-1.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/3-2.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/3-3.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/3-4.txt
+
+physique skill.md (3)
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/4-1.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/4-2.txt
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/4-3.txt
+
+إذا انقطع جزء أعد فتح رابطه منفردًا. إذا تعذّر ذلك جرّب رابط الجزء نفسه على github.com/adembenhadjsaid-dotcom/study/blob/main/parts/ مع اسم الملف. أكمل المهارات الأخرى ثم حدّد فقط الأجزاء التي تعذرت. لا تخمّن نصًا مفقودًا. إذا لم تتوفر الكتابة، وضّح ذلك واستعمل النصوص في المحادثة. لا تطلب إعادة الربط لمجرد نقص صلاحيات الكتابة.
+
+اقرأ تعليمات التدريس والتوصيات من الرابط التالي حتى END GUIDE وطبّقها في الجلسة، دون حفظها كملف خامس.
+https://raw.githubusercontent.com/adembenhadjsaid-dotcom/study/main/parts/guide.txt
+
+أعطني رابط المجلد الفعلي، وأسماء الملفات التي تحقّقت من حفظها وأي نواقص. لا تدّعِ النجاح دون تحقق.
+END STUDY V2
